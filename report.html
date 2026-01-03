@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapport de Projet - Plateforme Data Mining No-Code</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2.5cm;
+        }
+        body {
+            font-family: "Times New Roman", Times, serif;
+            line-height: 1.6;
+            color: #000;
+            margin: 0;
+            padding: 0;
+            text-align: justify;
+        }
+        .page-break {
+            page-break-after: always;
+            break-after: page;
+        }
+        /* Page de garde */
+        #cover-page {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 25cm;
+            padding: 1cm;
+            box-sizing: border-box;
+        }
+        .header-univ {
+            font-weight: bold;
+            font-size: 14pt;
+            margin-bottom: 20px;
+        }
+        .dept-info {
+            font-size: 12pt;
+            margin-bottom: 50px;
+        }
+        .report-title {
+            margin: 50px 0;
+        }
+        .report-title h1 {
+            font-size: 28pt;
+            text-transform: uppercase;
+            border-top: 2px solid #000;
+            border-bottom: 2px solid #000;
+            padding: 20px 0;
+            margin-bottom: 10px;
+        }
+        .report-title h2 {
+            font-size: 18pt;
+            font-weight: normal;
+        }
+        .personnel-info {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            text-align: left;
+            width: 100%;
+        }
+        .personnel-info div {
+            width: 45%;
+        }
+        .academic-year {
+            font-size: 14pt;
+            font-weight: bold;
+            margin-top: 50px;
+        }
+        /* Sections */
+        h1.section-title {
+            font-size: 18pt;
+            color: #1a237e;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        h2.subsection-title {
+            font-size: 14pt;
+            color: #283593;
+            margin-top: 20px;
+        }
+        p {
+            font-size: 12pt;
+            margin-bottom: 15px;
+        }
+        .img-placeholder {
+            border: 1px dashed #999;
+            background-color: #f9f9f9;
+            padding: 40px;
+            text-align: center;
+            margin: 20px 0;
+            font-style: italic;
+            color: #666;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: center;
+        }
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        .toc li {
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .toc a {
+            text-decoration: none;
+            color: #000;
+        }
+        /* Image Styling */
+        .img-container {
+            text-align: center;
+            margin: 25px 0;
+            page-break-inside: avoid;
+        }
+        .img-container img {
+            max-width: 90%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .img-caption {
+            font-size: 11pt;
+            font-style: italic;
+            margin-top: 10px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PAGE DE GARDE -->
+    <div id="cover-page" class="page-break">
+        <div class="header-univ">
+            République Algérienne Démocratique et Populaire<br>
+            Ministère de l’Enseignement Supérieur et de la Recherche Scientifique
+        </div>
+        
+        <div class="dept-info">
+            Université Abbas Laghrour – Khenchela<br>
+            Faculté des Sciences et de la Technologie<br>
+            Département d’Informatique<br>
+            Spécialité : Intelligence Artificielle
+        </div>
+
+        <div class="report-title">
+            <h2>PROJET DE MASTER 2</h2>
+            <h1>Plateforme de Data Mining "No-Code"</h1>
+        </div>
+
+        <div class="personnel-info">
+            <div>
+                <strong>Encadré par :</strong><br>
+                Dr. Azizi Nabil
+            </div>
+            <div>
+                <strong>Réalisé par :</strong><br>
+                - djeridi islem<br>
+                - ghalmi djouhar nassim
+            </div>
+        </div>
+
+        <div class="academic-year">
+            Année universitaire : 2025 – 2026
+        </div>
+    </div>
+
+    <!-- SOMMAIRE -->
+    <div class="page-break">
+        <h1 class="section-title">Table des Matières</h1>
+        <div class="toc">
+            <ul>
+                <li><a href="#s1">1. Introduction</a></li>
+                <li><a href="#s2">2. Objectifs du Projet</a></li>
+                <li><a href="#s3">3. Architecture de l’Application</a></li>
+                <li><a href="#s4">4. Technologies Utilisées</a></li>
+                <li><a href="#s5">5. Chargement des Données</a></li>
+                <li><a href="#s6">6. Prétraitement et Exploration des Données (EDA)</a></li>
+                <li><a href="#s7">7. Apprentissage Supervisé</a></li>
+                <li><a href="#s8">8. Apprentissage Non Supervisé</a></li>
+                <li><a href="#s9">9. Évaluation et Visualisation des Résultats</a></li>
+                <li><a href="#s10">10. Conclusion</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SECTION 1 -->
+    <section id="s1">
+        <h1 class="section-title">1. Introduction</h1>
+        <p>
+            Le Data Mining (ou fouille de données) est devenu un pilier fondamental de l'Intelligence Artificielle moderne, permettant d'extraire des connaissances à partir de volumes massifs de données. Cependant, la complexité de l'écriture de code peut constituer un frein pour de nombreux analystes et experts métier.
+        </p>
+        <p>
+            Ce projet présente le développement d'une plateforme "No-Code" dédiée au Data Mining. Cette application permet aux utilisateurs de parcourir l'intégralité du cycle de vie d'un projet de science des données — de l'ingestion à l'évaluation des modèles — via une interface graphique interactive, éliminant ainsi le besoin de programmation manuelle tout en respectant la rigueur académique des algorithmes d'apprentissage automatique.
+        </p>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section id="s2">
+        <h1 class="section-title">2. Objectifs du Projet</h1>
+        <p>L'objectif principal est de concevoir un environnement de travail modulaire et intuitif répondant aux exigences suivantes :</p>
+        <ul>
+            <li><strong>Accessibilité :</strong> Permettre à des utilisateurs non-programmeurs d'appliquer des méthodes complexes d'apprentissage supervisé et non supervisé.</li>
+            <li><strong>Modularité :</strong> Séparer strictement les étapes de traitement (Nettoyage, EDA, Modélisation) pour une gestion efficace.</li>
+            <li><strong>Pédagogie :</strong> Servir de support didactique pour les étudiants en Master IA en illustrant visuellement l'impact des paramètres algorithmiques.</li>
+            <li><strong>Automatisation :</strong> Intégrer des processus de prétraitement automatique comme l'encodage des variables et la normalisation.</li>
+        </ul>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section id="s3">
+        <h1 class="section-title">3. Architecture de l’Application</h1>
+        <p>
+            L'architecture de l'application repose sur un design modulaire structuré autour d'un noyau central développé avec Streamlit. Le système est découpé en modules spécialisés permettant une maintenance aisée et une extensibilité future.
+        </p>
+        <p>
+            Chaque page de l'application communique avec des bibliothèques de calcul intensif pour exécuter les tâches en temps réel, garantissant une réactivité optimale lors de l'ajustement des hyperparamètres.
+        </p>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section id="s4">
+        <h1 class="section-title">4. Technologies Utilisées</h1>
+        <p>Le projet a été implémenté en utilisant l'écosystème Python, leader dans le domaine de l'IA :</p>
+        <ul>
+            <li><strong>Streamlit :</strong> Framework principal pour la création de l'interface utilisateur web interactive.</li>
+            <li><strong>Pandas & NumPy :</strong> Manipulation et traitement des structures de données matricielles.</li>
+            <li><strong>Scikit-Learn :</strong> Implémentation des algorithmes d'apprentissage (KNN, SVM, Random Forest, K-Means).</li>
+            <li><strong>Plotly & Seaborn :</strong> Génération de graphiques interactifs et de visualisations statistiques.</li>
+        </ul>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section id="s5">
+        <h1 class="section-title">5. Chargement des Données</h1>
+        <p>
+            L'ingestion des données constitue la première étape. La plateforme supporte les formats CSV et Excel. Lors du chargement, un aperçu dynamique est généré pour permettre à l'utilisateur de valider l'intégrité de son jeu de données initial.
+        </p>
+        <div class="img-container">
+            <img src="file:///C:/Users/ISLEM DJ/Pictures/DATAMINNING.PNG" alt="Chargement">
+            <div class="img-caption">Figure 1 : Interface d'importation des fichiers de données</div>
+        </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section id="s6">
+        <h1 class="section-title">6. Prétraitement et Exploration des Données (EDA)</h1>
+        <p>
+            L'analyse exploratoire (EDA) est cruciale pour comprendre les corrélations et les distributions. La plateforme propose des matrices de corrélation, des histogrammes et des boxplots générés automatiquement.
+        </p>
+        <div class="img-container">
+            <img src="file:///C:/Users/ISLEM DJ/Pictures/DATAMINNIG0.PNG" alt="EDA">
+            <div class="img-caption">Figure 2 : Tableau de bord d'analyse exploratoire</div>
+        </div>
+        <p>
+            Le module de prétraitement offre des outils de nettoyage avancés : gestion des valeurs manquantes (imputation par moyenne/médiane), suppression des doublons, discrétisation des variables continues (Binning) et encodage catégoriel automatique.
+        </p>
+        <div class="img-container">
+            <img src="file:///C:/Users/ISLEM DJ/Pictures/DATAMINNING1.PNG" alt="Preprocessing">
+            <div class="img-caption">Figure 3 : Outils de nettoyage et de prétraitement</div>
+        </div>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section id="s7">
+        <h1 class="section-title">7. Apprentissage Supervisé</h1>
+        <p>
+            Le module de modélisation supervisée est divisé en deux catégories : la classification et la régression. L'utilisateur peut sélectionner son algorithme, définir la taille de l'échantillon de test et choisir les variables explicatives.
+        </p>
+        <p>Algorithmes intégrés :</p>
+        <ul>
+            <li><strong>Classification :</strong> K-Nearest Neighbors (KNN), Support Vector Machine (SVM), Arbres de Décision.</li>
+            <li><strong>Régression :</strong> Régression Linéaire, Support Vector Regression (SVR).</li>
+        </ul>
+        <div class="img-container">
+            <img src="file:///C:/Users/ISLEM DJ/Pictures/DATAMINNIG3.PNG" alt="Supervisé">
+            <div class="img-caption">Figure 4 : Paramétrage du modèle supervisé</div>
+        </div>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section id="s8">
+        <h1 class="section-title">8. Apprentissage Non Supervisé</h1>
+        <p>
+            Pour la découverte de structures cachées, le module de clustering propose des algorithmes robustes comme K-Means, le clustering hiérarchique et DBSCAN. L'application gère automatiquement la réduction de dimension via l'ACP (Analyse en Composantes Principales) pour permettre une visualisation en 2D des clusters formés.
+        </p>
+        <div class="img-container">
+            <img src="file:///C:/Users/ISLEM DJ/Pictures/DATMINNING5.PNG" alt="Clustering">
+            <div class="img-caption">Figure 5 : Analyse de clustering et réduction de dimension</div>
+        </div>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section id="s9">
+        <h1 class="section-title">9. Évaluation et Visualisation des Résultats</h1>
+        <p>
+            L'évaluation est l'étape finale permettant de valider la performance du modèle. Pour la classification, la plateforme génère une matrice de confusion et un rapport complet (Précision, Rappel, F1-Score). Pour la régression, les métriques RMSE et R² sont affichées avec un graphique de dispersion réel vs prédit.
+        </p>
+        <p>
+            Pour le clustering, le score de silhouette est utilisé pour évaluer la cohésion et la séparation des groupes formés.
+        </p>
+        <div class="img-container">
+            <img src="file:///C:/Users/ISLEM DJ/Pictures/DATAMINNIG4.PNG" alt="Evaluation">
+            <div class="img-caption">Figure 6 : Métriques d'évaluation et matrice de confusion</div>
+        </div>
+    </section>
+
+    <!-- SECTION 10 -->
+    <section id="s10">
+        <h1 class="section-title">10. Conclusion</h1>
+        <p>
+            Ce projet a permis de réaliser une solution logicielle complète pour le Data Mining, respectant les standards académiques tout en offrant une flexibilité "No-Code". La séparation modulaire garantit que les principes fondamentaux de l'IA ne sont pas occultés par l'interface simplifiée.
+        </p>
+        <p>
+            Les perspectives futures incluent l'intégration de techniques de Deep Learning et l'ajout de modules d'optimisation automatique des hyperparamètres (AutoML), consolidant ainsi la plateforme comme un outil de référence pour l'enseignement et l'analyse de données.
+        </p>
+    </section>
+
+</body>
+</html>
